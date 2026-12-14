@@ -143,8 +143,8 @@
   <text x="36" y="241" class="mono" font-size="9.5" letter-spacing="1.6" fill="#52525b">LOCATION</text>
   <text x="36" y="261" class="sans" font-size="13.5" font-weight="500" fill="#e4e4e7">Rio Grande do Sul, BR</text>
 
-  <text x="312" y="241" class="mono" font-size="9.5" letter-spacing="1.6" fill="#52525b">PROFILE</text>
-  <text x="312" y="261" class="sans" font-size="13.5" font-weight="500" fill="#e4e4e7">17y · Junior Developer</text>
+  <text x="312" y="241" class="mono" font-size="9.5" letter-spacing="1.6" fill="#52525b">ROLE</text>
+  <text x="312" y="261" class="sans" font-size="13.5" font-weight="500" fill="#e4e4e7">Junior Developer</text>
 
   <text x="594" y="241" class="mono" font-size="9.5" letter-spacing="1.6" fill="#52525b">CRAFT</text>
   <text x="594" y="261" class="sans" font-size="13.5" font-weight="500" fill="#e4e4e7">Web · Systems · Tooling</text>
