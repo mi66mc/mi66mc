@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 28" width="850" height="28" role="img" aria-label="02 // TELEMETRY">
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+  </style>
+  <line x1="2" y1="14" x2="18" y2="14" stroke="#71717a" stroke-opacity="0.45" stroke-width="1" />
+  <text x="28" y="17.5" class="mono" font-size="10.5" letter-spacing="1.8" fill="#71717a">02 // TELEMETRY</text>
+  <line x1="172" y1="14" x2="722" y2="14" stroke="#71717a" stroke-opacity="0.28" stroke-width="1" />
+  <text x="848" y="17.5" text-anchor="end" class="mono" font-size="10" letter-spacing="1.6" fill="#71717a" fill-opacity="0.75">GITHUB METRICS</text>
+</svg>

@@ -1,57 +1,47 @@
-<h1 align="center">sup, I'm <a href="https://github.com/mi66mc">mi66mc</a> 🧠</h1>
-<p align="center">17y | RS, Brazil 🇧🇷 | Junior Dev</p>
-
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Mono&weight=500&pause=1000&color=F7C058&background=272727&center=true&vCenter=true&width=435&height=45&lines=%24+building+stuff...;%24+learning...;%24+fixing+that+one+issue+from+3am..." alt="Typing SVG" />
+  <a href="https://github.com/mi66mc">
+    <img src="./assets/header.svg" width="100%" alt="mi66mc — Junior Developer from RS, Brazil" />
+  </a>
 </div>
 
----
-
-## 🚀 Projects
-
-- 🔗 [`Zerobin`](https://zerobin.vercel.app/) – Pastebin-style, focused on privacy
-- 🔗 [`Sumapp`](https://sumapp.vercel.app/) – Simple URL shortener
-- 💾 [`e8Bit Emulator`](https://github.com/mi66mc/e8bit_emulator) - A simple 8-bit virtual machine emulator written in Rust
-- 💻 [`pluto`](https://github.com/mi66mc/pluto) - Interpreted programming language written in Rust
-
----
-
-## 🧠 Tech Stack
+<br />
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Code-TypeScript-blue?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Code-JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Code-Java-red?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Code-Rust-brown?style=for-the-badge&logo=rust&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Code-Python-blue?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DB-PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DB-MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="./assets/stack.svg" width="100%" alt="Tech Stack — TypeScript, JavaScript, Rust, Python, Java, PostgreSQL, MySQL" />
 </div>
 
----
-
-## 📈 Stats
+<br />
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mi66mc&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=false"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mi66mc&layout=compact&langs_count=10&theme=midnight-purple"/>
+  <img src="./assets/divider-telemetry.svg" width="100%" alt="02 // Telemetry" />
 </div>
 
----
-
-## ⚡ GitHub Activity
+<br />
 
 <div align="center">
-  <img src="https://github.com/mi66mc/mi66mc/blob/output/github-contribution-grid-snake-dark.svg" alt="snake gif" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mi66mc&show_icons=true&include_all_commits=true&count_private=false&bg_color=09090b&border_color=27272a&border_radius=14&title_color=fafafa&text_color=a1a1aa&icon_color=e4e4e7&ring_color=fafafa" alt="mi66mc GitHub Stats" />
+  &nbsp;&nbsp;
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mi66mc&layout=compact&langs_count=8&bg_color=09090b&border_color=27272a&border_radius=14&title_color=fafafa&text_color=a1a1aa" alt="mi66mc Top Languages" />
 </div>
 
----
+<br />
 
-## 📬 Contact
+<div align="center">
+  <img src="./assets/divider-activity.svg" width="100%" alt="03 // Activity" />
+</div>
 
-- 🌐 [`GitHub`](https://github.com/mi66mc)
-- 📨 Open an issue or PR on any project!
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mi66mc/mi66mc/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mi66mc/mi66mc/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/mi66mc/mi66mc/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
 
----
+<br />
 
-> *“If works, don't touch it.”*
+<div align="center">
+  <a href="https://github.com/mi66mc">
+    <img src="./assets/footer.svg" width="100%" alt="If it works, don't touch it." />
+  </a>
+</div>

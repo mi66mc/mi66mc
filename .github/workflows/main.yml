@@ -8,9 +8,10 @@ on:
   # allows to manually run the job at any time
   workflow_dispatch:
   
-  # run on every push on the master branch
+  # run on every push on the main/master branch
   push:
     branches:
+    - main
     - master
     
   
@@ -29,8 +30,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#18181b&color_dots=#f4f4f5,#d4d4d8,#a1a1aa,#52525b,#18181b
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#fafafa&color_dots=#141417,#27272a,#52525b,#a1a1aa,#fafafa
           
           
       # push the content of <build_dir> to a branch

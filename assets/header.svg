@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 280" width="850" height="280" role="img" aria-label="mi66mc — Junior Developer, RS, Brazil">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d0d10" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+
+    <radialGradient id="topGlow" cx="38%" cy="0%" r="72%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.085" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="gridFade" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="72%" stop-color="#e4e4e7" />
+      <stop offset="100%" stop-color="#a1a1aa" />
+    </linearGradient>
+
+    <linearGradient id="prismGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fafafa" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#52525b" stop-opacity="0.35" />
+    </linearGradient>
+
+    <linearGradient id="topEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#27272a" stop-opacity="0" />
+      <stop offset="35%" stop-color="#fafafa" stop-opacity="0.28" />
+      <stop offset="65%" stop-color="#fafafa" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#27272a" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.85" fill="#ffffff" fill-opacity="0.13" />
+    </pattern>
+
+    <mask id="dotMask">
+      <rect width="850" height="280" fill="url(#gridFade)" />
+    </mask>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="848" height="278" rx="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .cursor {
+      animation: blink 1.15s steps(1, end) infinite;
+    }
+  </style>
+
+  <!-- Card Background -->
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="848" height="278" rx="14" fill="url(#bgGrad)" />
+    <rect x="1" y="1" width="848" height="278" fill="url(#topGlow)" />
+    <rect x="1" y="44" width="848" height="174" fill="url(#dotGrid)" mask="url(#dotMask)" />
+    <line x1="120" y1="1.5" x2="730" y2="1.5" stroke="url(#topEdge)" stroke-width="1" />
+  </g>
+
+  <!-- Outer Border -->
+  <rect x="1" y="1" width="848" height="278" rx="14" fill="none" stroke="#27272a" stroke-width="1" />
+
+  <!-- Top Editorial Bar -->
+  <line x1="1" y1="44" x2="849" y2="44" stroke="#27272a" stroke-width="1" />
+  <circle cx="30" cy="22.5" r="3" fill="none" stroke="#fafafa" stroke-width="1">
+    <animate attributeName="r" values="3;8.5;8.5" keyTimes="0;0.72;1" dur="2.6s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.75;0;0" keyTimes="0;0.72;1" dur="2.6s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="30" cy="22.5" r="3" fill="#fafafa" />
+  <text x="45" y="26.5" class="mono" font-size="11" letter-spacing="1.6" fill="#a1a1aa">00 // MI66MC.PROFILE</text>
+  <text x="822" y="26.5" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.4" fill="#52525b">30°S 51°W · RS, BRAZIL</text>
+
+  <!-- Registration Crosshairs -->
+  <g stroke="#3f3f46" stroke-width="1">
+    <line x1="596" y1="40" x2="596" y2="48" />
+    <line x1="592" y1="44" x2="600" y2="44" />
+    <line x1="596" y1="214" x2="596" y2="222" />
+    <line x1="592" y1="218" x2="600" y2="218" />
+  </g>
+
+  <!-- Vertical Architectural Divider -->
+  <line x1="596" y1="44" x2="596" y2="218" stroke="#1f1f23" stroke-width="1" />
+
+  <!-- Hero Left Content -->
+  <rect x="36" y="68" width="138" height="23" rx="11.5" fill="#141417" stroke="#27272a" stroke-width="1" />
+  <text x="105" y="83" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.8" fill="#d4d4d8">JUNIOR DEV</text>
+
+  <text x="34" y="154" class="sans" font-size="62" font-weight="700" letter-spacing="-2.4" fill="url(#titleGrad)">mi66mc</text>
+
+  <text x="36" y="189" class="mono" font-size="13" fill="#a1a1aa">
+    <tspan fill="#52525b">$ </tspan>building stuff · learning · fixing that 3am bug<tspan class="cursor" fill="#fafafa"> ▋</tspan>
+  </text>
+
+  <!-- Hero Right Minimalist Geometric Emblem -->
+  <g>
+    <!-- Faint coordinate axes -->
+    <line x1="646" y1="131" x2="802" y2="131" stroke="#1f1f23" stroke-width="1" />
+    <line x1="724" y1="62" x2="724" y2="200" stroke="#1f1f23" stroke-width="1" />
+
+    <!-- Rotating outer orbital ring -->
+    <g>
+      <circle cx="724" cy="131" r="64" fill="none" stroke="#27272a" stroke-width="1" stroke-dasharray="3 5" />
+      <circle cx="724" cy="67" r="2.2" fill="#fafafa" />
+      <circle cx="724" cy="195" r="1.8" fill="#52525b" />
+      <animateTransform attributeName="transform" type="rotate" from="0 724 131" to="360 724 131" dur="38s" repeatCount="indefinite" />
+    </g>
+
+    <!-- Counter-rotating inner orbital ring -->
+    <g>
+      <circle cx="724" cy="131" r="46" fill="none" stroke="#3f3f46" stroke-width="0.9" stroke-dasharray="14 8" />
+      <circle cx="770" cy="131" r="2" fill="#a1a1aa" />
+      <animateTransform attributeName="transform" type="rotate" from="360 724 131" to="0 724 131" dur="26s" repeatCount="indefinite" />
+    </g>
+
+    <!-- Wireframe Geometric Prism -->
+    <polygon points="724,95 755,113 755,149 724,167 693,149 693,113" fill="#111113" fill-opacity="0.85" stroke="url(#prismGrad)" stroke-width="1.25" />
+    <line x1="724" y1="95" x2="724" y2="131" stroke="#52525b" stroke-width="1" />
+    <line x1="693" y1="113" x2="724" y2="131" stroke="#71717a" stroke-width="1" />
+    <line x1="755" y1="113" x2="724" y2="131" stroke="#a1a1aa" stroke-width="1" />
+    <line x1="724" y1="131" x2="724" y2="167" stroke="#fafafa" stroke-width="1.1" stroke-opacity="0.85" />
+    <circle cx="724" cy="131" r="2.6" fill="#fafafa" />
+  </g>
+
+  <!-- Bottom Metadata Bar -->
+  <line x1="1" y1="218" x2="849" y2="218" stroke="#27272a" stroke-width="1" />
+  <line x1="284" y1="218" x2="284" y2="279" stroke="#27272a" stroke-width="1" />
+  <line x1="566" y1="218" x2="566" y2="279" stroke="#27272a" stroke-width="1" />
+
+  <text x="36" y="241" class="mono" font-size="9.5" letter-spacing="1.6" fill="#52525b">LOCATION</text>
+  <text x="36" y="261" class="sans" font-size="13.5" font-weight="500" fill="#e4e4e7">Rio Grande do Sul, BR</text>
+
+  <text x="312" y="241" class="mono" font-size="9.5" letter-spacing="1.6" fill="#52525b">PROFILE</text>
+  <text x="312" y="261" class="sans" font-size="13.5" font-weight="500" fill="#e4e4e7">17y · Junior Developer</text>
+
+  <text x="594" y="241" class="mono" font-size="9.5" letter-spacing="1.6" fill="#52525b">CRAFT</text>
+  <text x="594" y="261" class="sans" font-size="13.5" font-weight="500" fill="#e4e4e7">Web · Systems · Tooling</text>
+</svg>
